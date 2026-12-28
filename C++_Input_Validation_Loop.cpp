@@ -1,15 +1,18 @@
 #include <iostream>
+#include <limits>
 using namespace std;
 
 int main() {
     int n;
     cout << "Enter an integer between 0 and 20: ";
-    cin >> n;
+    while (!(cin >> n) || n < 0 || n > 20) {
+        if (cin.fail()) {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        }
 
-    while (n < 0 || n > 20) {
         cout << "Error" << endl;
         cout << "Enter another value: ";
-        cin >> n;
     }
 
     cout << n + 17 << endl;
