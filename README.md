@@ -1,2 +1,2 @@
-# PYTHON-AND-C-PROJECTS-
+# PYTHON-AND-Cpp-PROJECTS-
 Mini Projects 
